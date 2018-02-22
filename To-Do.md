@@ -1,3 +1,3 @@
-Lava
-Water
-etc
+* Water
+* Lava
+* Etc
